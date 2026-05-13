@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+.venv-py314-old/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Large model/cache files
+*.dll
+*.pyd
